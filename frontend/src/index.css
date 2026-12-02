@@ -1,0 +1,172 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: sans-serif;
+  background: #f0f2f5;
+  display: flex;
+  justify-content: center;
+  padding: 3rem 1rem;
+}
+
+.container {
+  background: white;
+  border-radius: 12px;
+  padding: 2rem;
+  width: 100%;
+  max-width: 500px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+}
+
+h1 {
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+  color: #1a1a1a;
+}
+
+.input-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 1.5rem;
+}
+
+.stats {
+  display: flex;
+  font-size: 0.9rem;
+  color: #555;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.input-row input {
+  flex: 1;
+  padding: 10px 14px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+}
+
+.input-row input:focus {
+  border-color: #6366f1;
+}
+
+.input-row button {
+  padding: 10px 18px;
+  background: #6366f1;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.input-row button:disabled {
+  background: #a5b4fc;
+  cursor: not-allowed;
+}
+
+.input-row button:hover {
+  background: #4f46e5;
+}
+
+ul {
+  list-style: none;
+}
+
+.todo-item {
+  display: flex;
+  align-items: left;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.todo-item:last-child {
+  border-bottom: none;
+}
+
+.todo-title {
+  cursor: pointer;
+  font-size: 1rem;
+  color: #1a1a1a;
+}
+
+.todo-title.done {
+  text-decoration: line-through;
+  color: #aaa;
+}
+
+.delete-btn {
+  background: none;
+  border: none;
+  color: #ccc;
+  font-size: 1.2rem;
+  cursor: pointer;
+  padding: 0 4px;
+}
+
+.delete-btn:hover {
+  color: #ef4444;
+}
+
+.update-btn {
+  background: none;
+  border: none;
+  color: #ccc;
+  font-size: 1.2rem;
+  cursor: pointer;
+  padding: 0 4px;
+}
+
+.update-btn:hover {
+  color: #3b82f6;
+}
+
+.edit-input {
+  flex: 1;
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 1rem;
+}
+
+.edit-input:focus {
+  border-color: #6366f1;
+}
+
+.empty {
+  text-align: center;
+  color: #777;
+  font-style: italic;
+  padding: 2rem 0;
+  font-size: 1rem;
+}
+
+.todo-item.priority-high {
+  border-left: 4px solid #ff4444;
+  background-color: #fff5f5;
+}
+
+.todo-item.priority-medium {
+  border-left: 4px solid #ffbb33;
+  background-color: #fffbf0;
+}
+
+.todo-item.priority-low {
+  border-left: 4px solid #44bb44;
+  background-color: #f5fff5;
+}
+.priority-select {
+  margin-left: auto;
+  padding: 4px 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  background: white;
+  text-align: right;
+}

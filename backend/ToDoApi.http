@@ -1,0 +1,19 @@
+@host = http://localhost:5195
+
+GET {{host}}/api/todos
+Accept: application/json
+
+###
+
+POST {{host}}/api/todos
+Content-Type: application/json
+
+{ "title": "Write README", "priority": "High" }
+
+###
+
+PUT {{host}}/api/todos/1/complete
+
+###
+
+DELETE {{host}}/api/todos/1
